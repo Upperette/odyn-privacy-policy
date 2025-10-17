@@ -3,7 +3,7 @@
 ## 1. Verantwortlicher
 **Name:** Lukas Wilke  
 **App:** Odyn – WOD Tracker  
-**E-Mail:** [deine Kontakt-E-Mail hier einfügen]  
+**E-Mail:** lukas-wilke@outlook.de
 **Sitz:** Barsinghausen, Deutschland  
 
 Als Einzelunternehmer bin ich verantwortlich für die Verarbeitung personenbezogener Daten in dieser App.
