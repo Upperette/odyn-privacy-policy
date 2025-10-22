@@ -1,4 +1,156 @@
-# Datenschutzerklärung
+# Privacy Policy English/EN
+
+## 1. Controller
+**Name:** Lukas Wilke  
+**App:** Odyn – WOD Tracker  
+**E-Mail:** lukas-wilke@outlook.de  
+**Location:** Barsinghausen, Germany  
+
+As a sole proprietor, I am responsible for the processing of personal data within this app.
+
+---
+
+## 2. General Information
+Protecting your data is important to me. This Privacy Policy explains what personal data is processed in the app **“Odyn – WOD Tracker”**, for what purposes, and what rights you have.  
+The app is operated in accordance with the **General Data Protection Regulation (GDPR)**, the **German Federal Data Protection Act (BDSG)**, and applicable data-protection laws in Austria and Switzerland.
+
+---
+
+## 3. Data Processing in the App
+
+### 3.1. User Account and Authentication
+To use the app, a user account is required.  
+Login is available via **e-mail and password** or optionally via **Google Sign-In** (Firebase Authentication).  
+The information you provide (e-mail address, password or Google profile name, Google ID) is transmitted to **Google Firebase** for authentication purposes and used solely for account management.
+
+**Service Provider:**  
+Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland  
+(Processing may also occur in the USA; Standard Contractual Clauses pursuant to Art. 46 GDPR)
+
+---
+
+### 3.2. Cloud Storage (Workouts, Statistics, Groups)
+Your workout data, scores, and group information are stored in **Google Cloud Firestore**.  
+These data are associated only with your account and are used to provide core app features (e.g., saving results, leaderboards, statistics).
+
+---
+
+### 3.3. AI Features (Workout Plan Generation & Whiteboard Scan)
+The app provides AI-powered features for analyzing and generating training content.
+
+- **Workout Plan Generation:**  
+  Text input such as training goals, age, height, or performance level is sent to the **OpenAI API** to generate personalized workout plans.  
+  The transmitted data are processed solely to fulfill the specific request and are **not** used for model training.
+
+- **Whiteboard Scan:**  
+  When scanning whiteboards, photos are processed to detect **names and scores**.  
+  The detected names are used only to assign results to the corresponding profiles and to display them in the scoreboard.  
+  No data are shared or used for advertising or AI-training purposes.
+
+Processing is based on your **consent pursuant to Art. 6 (1)(a) GDPR**.  
+If you do not grant consent, these AI features remain disabled.
+
+**Service Provider:**  
+OpenAI, L.L.C., 3180 18th Street, San Francisco, CA 94110, USA  
+Privacy Policy: [https://openai.com/privacy](https://openai.com/privacy)
+
+---
+
+### 3.4. App Usage Analytics (Firebase Analytics – optional)
+To improve the app, **Firebase Analytics** may be used.  
+Anonymous statistics about app usage and crashes are collected.  
+IP addresses are anonymized; personal workout contents are **not** analyzed.  
+Collection takes place only after your explicit consent in the consent dialog.
+
+**Service Provider:**  
+Google Ireland Limited
+
+---
+
+### 3.5. Advertising (Google AdMob)
+The app uses **Google AdMob** for monetization.
+
+- **Without Consent:**  
+  Only **non-personalized ads (NPA)** are displayed.  
+  These ads rely solely on contextual information (e.g., app category, language, time of day) and do **not** use tracking, user profiles, or device IDs.  
+  This form of advertising is considered technically necessary and therefore allowed without prior consent.
+
+- **With Consent:**  
+  After you grant consent, **personalized ads** may be shown.  
+  In this case, Google processes pseudonymous usage data (e.g., device ID, interaction data) to serve interest-based advertising.
+
+**Service Provider:**  
+Google Ireland Limited  
+More information: [https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
+
+---
+
+### 3.6. No Location or Motion Data
+The app does **not** collect any location (GPS) or motion data.
+
+---
+
+### 3.7. Subscription and In-App Purchases
+When purchasing a subscription (e.g., Premium / AI features), payment is processed via the respective app store (**Google Play / Apple App Store**).  
+Personal data such as name, e-mail, or transaction ID are processed by the store.  
+The app itself does **not** store any payment information.
+
+---
+
+## 4. Legal Bases
+Data processing takes place on the following legal bases:
+
+- **Art. 6 (1)(b) GDPR** – Performance of a contract (providing app functions)  
+- **Art. 6 (1)(a) GDPR** – Your consent (AI, analytics, personalized ads)  
+- **Art. 6 (1)(f) GDPR** – Legitimate interests (security, stability, error analysis)  
+- **Section 25 (2) TTDSG / equivalent EU rules** – Technically necessary access to device data (non-personalized ads)
+
+---
+
+## 5. Data Deletion
+You can delete your account at any time.  
+All associated data (profile, workouts, groups, statistics) will then be permanently removed from the database.  
+Data required for billing purposes are retained in accordance with statutory retention periods.
+
+---
+
+## 6. Data Disclosure
+No personal data are disclosed to third parties other than the listed service providers (**Firebase, OpenAI, AdMob, App Stores**).  
+No commercial transfer or external analysis of user data takes place.
+
+---
+
+## 7. Security
+The app uses **HTTPS encryption**, Firebase security rules, and authentication tokens to protect stored data against unauthorized access.  
+Server locations are – where technically possible – within the EU (e.g., Belgium, Finland).
+
+---
+
+## 8. User Rights
+You have the following rights at any time:
+
+- Right of access (Art. 15 GDPR)  
+- Right to rectification (Art. 16 GDPR)  
+- Right to erasure (Art. 17 GDPR)  
+- Right to restriction of processing (Art. 18 GDPR)  
+- Right to data portability (Art. 20 GDPR)  
+- Right to object (Art. 21 GDPR)
+
+To exercise these rights, simply send an e-mail to the contact address listed above.
+
+---
+
+## 9. Changes to This Privacy Policy
+This Privacy Policy may be updated as needed (e.g., due to feature or legal changes).  
+The current version is available within the app or at the published URL.
+
+---
+
+**Effective Date:** October 2025
+
+
+
+# Datenschutzerklärung Deutsch/German/DE
 
 ## 1. Verantwortlicher
 **Name:** Lukas Wilke  
